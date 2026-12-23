@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use Leonore source code or pretrained weights in your research, please cite the release below."
+type: software
+title: "Leonore: Open-Vocabulary Single-Cell Flow Cytometry Foundation Model"
+version: "12.3.0-r3"
+date-released: "2026-12-08"
+license: AGPL-3.0
+url: "https://leonore.atomic-lab.org"
+repository-code: "https://github.com/atomiclaboratory/leonore"
+identifiers:
+  - type: url
+    value: "https://huggingface.co/atomiclab/leonore-12.3.0-r3"
+    description: "Unencrypted academic pretrained weights (Academic / Non-Commercial Research License v1.0)"
+keywords:
+  - flow cytometry
+  - foundation model
+  - single-cell immunology
+  - conformal prediction
+  - set transformer
+  - open-vocabulary marker ontology
+authors:
+  - family-names: Tomic
+    given-names: Ivan
+    affiliation: "aTomic Lab, Oxford, UK"
+  - family-names: Tomic
+    given-names: Adriana
+    email: adriana@atomic-lab.org
+    affiliation: "aTomic Lab, Oxford, UK; University of Oxford, Oxford, UK"
+preferred-citation:
+  type: article
+  title: "Leonore, a cytometry foundation model for identifying immune cells across studies"
+  year: 2026
+  authors:
+    - family-names: Tomic
+      given-names: Ivan
+    - family-names: Tomic
+      given-names: Adriana
+  notes: "Manuscript prepared for submission; pinned software and weight release leonore-12.3.0-r3."

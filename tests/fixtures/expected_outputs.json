@@ -1,0 +1,348 @@
+{
+  "generated_at_utc": "2026-11-25T14:15:12.940339+00:00",
+  "release_version": "leonore-12.3.0-r3",
+  "conformal_contract_version": "12.1.0-exact-contract-r1",
+  "ontology_schema_version": "12.1.0-mature-leukocyte-r1",
+  "normalization_contract_version": "12.2.0-two-pass-leukocyte-5d-r2",
+  "reference_device": "cpu_float32",
+  "bound_artifact_sha256": {
+    "model_weights": "ccb40936c89e1b3f83a33f7912c3e99db7d2b0b2b399c6a202b509e2eeebc178",
+    "temperature_scaler": "cbdb4197b67d6efb75e39ab5229f55896d52f4925d95359e27bc1fa98039f8a6",
+    "conformal_cutoffs": "d87bcb1a48d9b32a3d22db8e40d906a385231506127c8cb89f5ba2db9775c3f3"
+  },
+  "cases": {
+    "pbmc_full_model_only": {
+      "n_valid_events": 1200,
+      "routed_expert_id": 12,
+      "predicted_specimen_id": 1,
+      "predicted_specimen_label": "PBMC",
+      "specimen_confidence": 0.78764,
+      "tier2_counts": {
+        "Lymphocyte": 1019,
+        "Monocyte": 181,
+        "Granulocyte": 0
+      },
+      "tier3_counts": {
+        "CD4+ T": 375,
+        "CD8+ T": 212,
+        "B Cell": 149,
+        "NK Cell": 282,
+        "Monocyte": 181,
+        "Granulocyte": 1
+      },
+      "tier3_mean_probs": [
+        0.31281,
+        0.17698,
+        0.12965,
+        0.20946,
+        0.15185,
+        0.01924
+      ],
+      "conformal_head": "tier3",
+      "alpha": 0.05,
+      "exact_mean_set_size": 1.1908,
+      "exact_guaranteed_finite_sample": true,
+      "exact_clustered_mean_set_size": 1.0042,
+      "exact_clustered_guaranteed_finite_sample": true,
+      "heuristic_mean_set_size": 1.1892,
+      "heuristic_singleton_rate": 0.81083,
+      "heuristic_guaranteed_finite_sample": false
+    },
+    "pbmc_full_model_plus_rules": {
+      "n_valid_events": 1200,
+      "routed_expert_id": 12,
+      "predicted_specimen_id": 1,
+      "predicted_specimen_label": "PBMC",
+      "specimen_confidence": 0.78764,
+      "tier2_counts": {
+        "Lymphocyte": 1019,
+        "Monocyte": 181,
+        "Granulocyte": 0
+      },
+      "tier3_counts": {
+        "CD4+ T": 375,
+        "CD8+ T": 212,
+        "B Cell": 149,
+        "NK Cell": 282,
+        "Monocyte": 181,
+        "Granulocyte": 1
+      },
+      "tier3_mean_probs": [
+        0.31281,
+        0.17698,
+        0.12965,
+        0.20946,
+        0.15185,
+        0.01924
+      ],
+      "conformal_head": "tier3",
+      "alpha": 0.05,
+      "exact_mean_set_size": 1.1908,
+      "exact_guaranteed_finite_sample": true,
+      "exact_clustered_mean_set_size": 1.0042,
+      "exact_clustered_guaranteed_finite_sample": true,
+      "heuristic_mean_set_size": 1.1892,
+      "heuristic_singleton_rate": 0.81083,
+      "heuristic_guaranteed_finite_sample": false
+    },
+    "pbmc_zero_dye_e0": {
+      "n_valid_events": 1200,
+      "routed_expert_id": 0,
+      "predicted_specimen_id": 1,
+      "predicted_specimen_label": "PBMC",
+      "specimen_confidence": 0.86049,
+      "tier2_counts": {
+        "Lymphocyte": 1200,
+        "Monocyte": 0,
+        "Granulocyte": 0
+      },
+      "tier3_counts": {
+        "CD4+ T": 876,
+        "CD8+ T": 16,
+        "B Cell": 62,
+        "NK Cell": 73,
+        "Monocyte": 173,
+        "Granulocyte": 0
+      },
+      "tier3_mean_probs": [
+        0.47008,
+        0.20665,
+        0.09736,
+        0.10935,
+        0.09769,
+        0.01888
+      ],
+      "conformal_head": "tier2",
+      "alpha": 0.1,
+      "exact_mean_set_size": 2.0458,
+      "exact_guaranteed_finite_sample": true,
+      "exact_clustered_mean_set_size": 1.7017,
+      "exact_clustered_guaranteed_finite_sample": true,
+      "heuristic_mean_set_size": 1.8725,
+      "heuristic_singleton_rate": 0.1275,
+      "heuristic_guaranteed_finite_sample": false
+    },
+    "pbmc_cd3_1dye_e1": {
+      "n_valid_events": 1200,
+      "routed_expert_id": 1,
+      "predicted_specimen_id": 1,
+      "predicted_specimen_label": "PBMC",
+      "specimen_confidence": 0.90962,
+      "tier2_counts": {
+        "Lymphocyte": 1200,
+        "Monocyte": 0,
+        "Granulocyte": 0
+      },
+      "tier3_counts": {
+        "CD4+ T": 489,
+        "CD8+ T": 99,
+        "B Cell": 305,
+        "NK Cell": 285,
+        "Monocyte": 8,
+        "Granulocyte": 14
+      },
+      "tier3_mean_probs": [
+        0.31477,
+        0.19652,
+        0.18686,
+        0.1779,
+        0.07189,
+        0.05206
+      ],
+      "conformal_head": "tier3",
+      "alpha": 0.1,
+      "exact_mean_set_size": 1.0408,
+      "exact_guaranteed_finite_sample": true,
+      "exact_clustered_mean_set_size": 1.0,
+      "exact_clustered_guaranteed_finite_sample": true,
+      "heuristic_mean_set_size": 1.0408,
+      "heuristic_singleton_rate": 0.95917,
+      "heuristic_guaranteed_finite_sample": false
+    },
+    "pbmc_cd45_1dye_e3": {
+      "n_valid_events": 1200,
+      "routed_expert_id": 3,
+      "predicted_specimen_id": 1,
+      "predicted_specimen_label": "PBMC",
+      "specimen_confidence": 0.93195,
+      "tier2_counts": {
+        "Lymphocyte": 1200,
+        "Monocyte": 0,
+        "Granulocyte": 0
+      },
+      "tier3_counts": {
+        "CD4+ T": 289,
+        "CD8+ T": 400,
+        "B Cell": 147,
+        "NK Cell": 237,
+        "Monocyte": 16,
+        "Granulocyte": 111
+      },
+      "tier3_mean_probs": [
+        0.24154,
+        0.2464,
+        0.19607,
+        0.1231,
+        0.05435,
+        0.13854
+      ],
+      "conformal_head": "tier3",
+      "alpha": 0.1,
+      "exact_mean_set_size": 1.0258,
+      "exact_guaranteed_finite_sample": true,
+      "exact_clustered_mean_set_size": 1.0,
+      "exact_clustered_guaranteed_finite_sample": true,
+      "heuristic_mean_set_size": 1.0258,
+      "heuristic_singleton_rate": 0.97417,
+      "heuristic_guaranteed_finite_sample": false
+    },
+    "pbmc_cd3_cd8_2dye_e10": {
+      "n_valid_events": 1200,
+      "routed_expert_id": 10,
+      "predicted_specimen_id": 1,
+      "predicted_specimen_label": "PBMC",
+      "specimen_confidence": 0.82796,
+      "tier2_counts": {
+        "Lymphocyte": 1200,
+        "Monocyte": 0,
+        "Granulocyte": 0
+      },
+      "tier3_counts": {
+        "CD4+ T": 394,
+        "CD8+ T": 212,
+        "B Cell": 10,
+        "NK Cell": 584,
+        "Monocyte": 0,
+        "Granulocyte": 0
+      },
+      "tier3_mean_probs": [
+        0.38192,
+        0.17881,
+        0.0817,
+        0.31832,
+        0.02557,
+        0.01367
+      ],
+      "conformal_head": "tier3",
+      "alpha": 0.1,
+      "exact_mean_set_size": 3.8875,
+      "exact_guaranteed_finite_sample": true,
+      "exact_clustered_mean_set_size": 2.0642,
+      "exact_clustered_guaranteed_finite_sample": true,
+      "heuristic_mean_set_size": 2.2667,
+      "heuristic_singleton_rate": 0.49167,
+      "heuristic_guaranteed_finite_sample": false
+    },
+    "pbmc_oligoplex_cd45_cd3_cd19_e11": {
+      "n_valid_events": 1200,
+      "routed_expert_id": 11,
+      "predicted_specimen_id": 1,
+      "predicted_specimen_label": "PBMC",
+      "specimen_confidence": 0.93237,
+      "tier2_counts": {
+        "Lymphocyte": 1016,
+        "Monocyte": 175,
+        "Granulocyte": 9
+      },
+      "tier3_counts": {
+        "CD4+ T": 415,
+        "CD8+ T": 175,
+        "B Cell": 228,
+        "NK Cell": 54,
+        "Monocyte": 175,
+        "Granulocyte": 153
+      },
+      "tier3_mean_probs": [
+        0.30472,
+        0.19911,
+        0.19736,
+        0.07069,
+        0.14211,
+        0.08602
+      ],
+      "conformal_head": "tier3",
+      "alpha": 0.1,
+      "exact_mean_set_size": 2.8383,
+      "exact_guaranteed_finite_sample": true,
+      "exact_clustered_mean_set_size": 1.98,
+      "exact_clustered_guaranteed_finite_sample": true,
+      "heuristic_mean_set_size": 2.5092,
+      "heuristic_singleton_rate": 0.1175,
+      "heuristic_guaranteed_finite_sample": false
+    },
+    "whole_blood_full_exploratory": {
+      "n_valid_events": 1200,
+      "routed_expert_id": 12,
+      "predicted_specimen_id": 0,
+      "predicted_specimen_label": "Whole_Blood",
+      "specimen_confidence": 0.9658,
+      "tier2_counts": {
+        "Lymphocyte": 344,
+        "Monocyte": 83,
+        "Granulocyte": 773
+      },
+      "tier3_counts": {
+        "CD4+ T": 166,
+        "CD8+ T": 85,
+        "B Cell": 53,
+        "NK Cell": 40,
+        "Monocyte": 83,
+        "Granulocyte": 773
+      },
+      "tier3_mean_probs": [
+        0.13882,
+        0.07166,
+        0.04566,
+        0.04692,
+        0.07012,
+        0.62683
+      ],
+      "conformal_head": "tier3",
+      "alpha": 0.05,
+      "exact_mean_set_size": 1.9667,
+      "exact_guaranteed_finite_sample": true,
+      "exact_clustered_mean_set_size": 1.0,
+      "exact_clustered_guaranteed_finite_sample": true,
+      "heuristic_mean_set_size": 1.7017,
+      "heuristic_singleton_rate": 0.29833,
+      "heuristic_guaranteed_finite_sample": false
+    },
+    "whole_blood_zero_dye_e0": {
+      "n_valid_events": 1200,
+      "routed_expert_id": 0,
+      "predicted_specimen_id": 0,
+      "predicted_specimen_label": "Whole_Blood",
+      "specimen_confidence": 0.97329,
+      "tier2_counts": {
+        "Lymphocyte": 355,
+        "Monocyte": 127,
+        "Granulocyte": 718
+      },
+      "tier3_counts": {
+        "CD4+ T": 0,
+        "CD8+ T": 0,
+        "B Cell": 345,
+        "NK Cell": 0,
+        "Monocyte": 134,
+        "Granulocyte": 721
+      },
+      "tier3_mean_probs": [
+        0.01092,
+        0.05639,
+        0.15241,
+        0.01043,
+        0.18745,
+        0.5824
+      ],
+      "conformal_head": "tier2",
+      "alpha": 0.1,
+      "exact_mean_set_size": 1.9658,
+      "exact_guaranteed_finite_sample": true,
+      "exact_clustered_mean_set_size": 2.2958,
+      "exact_clustered_guaranteed_finite_sample": true,
+      "heuristic_mean_set_size": 1.9658,
+      "heuristic_singleton_rate": 0.03417,
+      "heuristic_guaranteed_finite_sample": false
+    }
+  }
+}
